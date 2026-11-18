@@ -36,3 +36,5 @@ The access policy applies to package downloads during the early period. Sponsors
 ## Support and scope
 
 The initial compatibility scope is **Ubuntu 20.04 LTS (Focal), amd64**, and only the packages listed in the live catalogue. Ubuntu Pro/ESM packages and other Ubuntu releases are outside this pilot's support scope. Check [getpatched.dev](https://getpatched.dev) for current package status and installation instructions; do not add an APT source until a release is published there.
+
+[![advertisement](https://ads.servead.net/i/969efeda-1172-4bc3-b016-8963311ffd5e.svg)](https://ads.servead.net/c/969efeda-1172-4bc3-b016-8963311ffd5e)
